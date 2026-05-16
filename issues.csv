@@ -1,0 +1,901 @@
+title,description,site,severity,status,createdAt
+Missing consent form,Consent form not in file for patient 001,Site-101,major,open,2025-01-05T08:12:00Z
+Late visit,Visit week 2 occurred on week 3,Site-102,minor,in_progress,2025-01-06T10:45:00Z
+Drug temp excursion,IP stored above max temp for 4 hours,Site-103,critical,open,2025-01-07T14:22:00Z
+Unblinded email,Coordinator emailed treatment arm to CRA,Site-104,major,resolved,2025-01-08T09:33:00Z
+Missing AE log,Adverse event log missing for screening,Site-105,minor,open,2025-01-09T11:05:00Z
+Lab sample delayed,Whole blood sample arrived 2 days late,Site-106,minor,in_progress,2025-01-10T16:18:00Z
+Protocol deviation,Dose administered outside 2 hour window,Site-107,major,open,2025-01-11T07:50:00Z
+Informed consent error,Consent signed after randomization,Site-108,critical,resolved,2025-01-12T13:41:00Z
+IP accountability gap,Drug count mismatch by 3 tablets,Site-109,major,in_progress,2025-01-13T08:29:00Z
+Visit window missed,Follow up visit outside 14 day window,Site-110,minor,open,2025-01-14T15:02:00Z
+Data query unresolved,Query on hematology lab open 21 days,Site-111,major,open,2025-01-15T10:11:00Z
+SAE reporting delay,SAE reported 30 hours after occurrence,Site-112,critical,in_progress,2025-01-16T09:05:00Z
+Medication error,Wrong dose administered to subject 042,Site-113,critical,open,2025-01-17T12:33:00Z
+Signature missing,PI signature missing on CRF page 14,Site-114,minor,resolved,2025-01-18T14:20:00Z
+Eligibility criteria not met,Creatinine clearance below inclusion threshold,Site-115,major,open,2025-01-19T08:44:00Z
+Randomization error,Subject randomized without IRT confirmation,Site-116,critical,in_progress,2025-01-20T11:15:00Z
+Source doc mismatch,CRF date differs from source medical record,Site-117,minor,open,2025-01-21T16:07:00Z
+Training certificate expired,GCP training expired for sub investigator,Site-118,major,open,2025-01-22T09:22:00Z
+Delegation log outdated,Delegation log not updated since month 1,Site-119,minor,in_progress,2025-01-23T13:55:00Z
+IRB approval lapsed,IRB renewal submission delayed by 10 days,Site-120,major,resolved,2025-01-24T10:30:00Z
+Missing consent form,Consent form not in file for patient 005,Site-121,major,open,2025-01-25T08:10:00Z
+Late visit,Visit week 6 occurred on week 8,Site-122,minor,open,2025-01-26T12:40:00Z
+Drug temp excursion,IP stored below min temp for 12 hours,Site-123,critical,in_progress,2025-01-27T15:18:00Z
+Unblinded email,CRA forwarded unblinded report to site staff,Site-124,major,resolved,2025-01-28T09:05:00Z
+Missing AE log,Concomitant medication log incomplete,Site-125,minor,open,2025-01-29T14:22:00Z
+Lab sample delayed,Urine sample temperature out of range,Site-126,minor,in_progress,2025-01-30T11:33:00Z
+Protocol deviation,Concomitant med not logged per protocol,Site-127,major,open,2025-01-31T16:44:00Z
+Informed consent error,Consent version v2 used instead of v3,Site-128,critical,open,2025-02-01T08:15:00Z
+IP accountability gap,Returned blister packs not accounted for,Site-129,major,in_progress,2025-02-02T10:50:00Z
+Visit window missed,Screening visit occurred 16 days early,Site-130,minor,resolved,2025-02-03T13:21:00Z
+Data query unresolved,Weight query open for 18 days,Site-131,major,open,2025-02-04T09:10:00Z
+SAE reporting delay,Grade 3 SAE reported after weekend,Site-132,critical,open,2025-02-05T11:25:00Z
+Medication error,Placebo dispensed instead of active drug,Site-133,critical,in_progress,2025-02-06T14:30:00Z
+Signature missing,Coordinator signature missing on EDC,Site-134,minor,open,2025-02-07T08:40:00Z
+Eligibility criteria not met,HbA1c above 8.5 percent at screening,Site-135,major,open,2025-02-08T12:15:00Z
+Randomization error,IRT system timeout during randomization,Site-136,critical,open,2025-02-09T15:05:00Z
+Source doc mismatch,Vital signs transcribed incorrectly to CRF,Site-137,minor,in_progress,2025-02-10T09:55:00Z
+Training certificate expired,Phlebotomist training expired 5 days ago,Site-138,major,open,2025-02-11T11:20:00Z
+Delegation log outdated,Study coordinator role added without log,Site-139,minor,resolved,2025-02-12T16:30:00Z
+IRB approval lapsed,Amendment implemented before IRB approval,Site-140,major,open,2025-02-13T08:50:00Z
+Missing consent form,Consent form missing page 2 signature,Site-141,major,open,2025-02-14T10:05:00Z
+Late visit,Treatment visit delayed by 3 days,Site-142,minor,in_progress,2025-02-15T13:15:00Z
+Drug temp excursion,Fridge alarm triggered during power outage,Site-143,critical,open,2025-02-16T07:40:00Z
+Unblinded email,Subject name attached to treatment code,Site-144,major,resolved,2025-02-17T09:25:00Z
+Missing AE log,Mild headache not documented in AE log,Site-145,minor,open,2025-02-18T14:10:00Z
+Lab sample delayed,Blood tube hemolyzed during transit,Site-146,minor,in_progress,2025-02-19T11:45:00Z
+Protocol deviation,Fasting requirement not met prior to visit,Site-147,major,open,2025-02-20T16:20:00Z
+Informed consent error,Subject not given adequate time to review,Site-148,critical,open,2025-02-21T08:30:00Z
+IP accountability gap,Drug dispensing log missing entries,Site-149,major,in_progress,2025-02-22T10:55:00Z
+Visit window missed,Exit visit scheduled outside protocol range,Site-150,minor,resolved,2025-02-23T13:00:00Z
+Data query unresolved,ECG date discrepancy query pending,Site-151,major,open,2025-02-24T09:40:00Z
+SAE reporting delay,Hospitalization SAE reported 2 days late,Site-152,critical,in_progress,2025-02-25T12:10:00Z
+Medication error,Double dose administered by mistake,Site-153,critical,open,2025-02-26T15:25:00Z
+Signature missing,PI signature missing on lab requisition,Site-154,minor,open,2025-02-27T08:15:00Z
+Eligibility criteria not met,Platelet count below lower limit,Site-155,major,in_progress,2025-02-28T11:30:00Z
+Randomization error,Subject randomized before eligibility confirmed,Site-156,critical,open,2025-03-01T14:05:00Z
+Source doc mismatch,AE onset date differs between records,Site-157,minor,open,2025-03-02T09:50:00Z
+Training certificate expired,Investigator GCP cert expired,Site-158,major,resolved,2025-03-03T12:35:00Z
+Delegation log outdated,Pharmacy staff added to log late,Site-159,minor,open,2025-03-04T16:15:00Z
+IRB approval lapsed,Continuing review overdue by 7 days,Site-160,major,in_progress,2025-03-05T08:00:00Z
+Missing consent form,Consent form not dated properly,Site-161,major,open,2025-03-06T10:20:00Z
+Late visit,Week 12 visit delayed by 5 days,Site-162,minor,open,2025-03-07T13:45:00Z
+Drug temp excursion,Light exposure noted for photosensitive IP,Site-163,critical,open,2025-03-08T07:30:00Z
+Unblinded email,Treatment assignment mentioned in progress notes,Site-164,major,resolved,2025-03-09T09:10:00Z
+Missing AE log,Serious AE missing follow up entries,Site-165,major,in_progress,2025-03-10T14:50:00Z
+Lab sample delayed,CSF sample temperature not recorded,Site-166,minor,open,2025-03-11T11:15:00Z
+Protocol deviation,Concomitant prohibited med started,Site-167,critical,open,2025-03-12T16:00:00Z
+Informed consent error,Assent form missing for minor,Site-168,critical,in_progress,2025-03-13T08:25:00Z
+IP accountability gap,Unused IP not returned to depot,Site-169,major,open,2025-03-14T10:40:00Z
+Visit window missed,Screening failed visit not logged,Site-170,minor,resolved,2025-03-15T13:55:00Z
+Data query unresolved,Diastolic BP value out of expected range,Site-171,major,open,2025-03-16T09:30:00Z
+SAE reporting delay,Death SAE reported 4 days after event,Site-172,critical,open,2025-03-17T12:05:00Z
+Medication error,Expired IP dispensed to patient,Site-173,critical,in_progress,2025-03-18T15:40:00Z
+Signature missing,Pharmacist signature missing on dispensing,Site-174,minor,open,2025-03-19T08:55:00Z
+Eligibility criteria not met,Prior biologic use within 6 months,Site-175,major,open,2025-03-20T11:10:00Z
+Randomization error,Stratification variable entered incorrectly,Site-176,critical,open,2025-03-21T14:35:00Z
+Source doc mismatch,Medication start date inconsistent,Site-177,minor,in_progress,2025-03-22T09:00:00Z
+Training certificate expired,CRC delegation log training outdated,Site-178,major,open,2025-03-23T12:25:00Z
+Delegation log outdated,Temporary staff not removed from log,Site-179,minor,resolved,2025-03-24T16:50:00Z
+IRB approval lapsed,Financial disclosure form not submitted,Site-180,major,open,2025-03-25T08:10:00Z
+Missing consent form,Consent form language not in subject primary,Site-181,major,in_progress,2025-03-26T10:30:00Z
+Late visit,Week 24 visit occurred on day 170,Site-182,minor,open,2025-03-27T13:45:00Z
+Drug temp excursion,Thaw and refreeze cycle detected for biologics,Site-183,critical,open,2025-03-28T07:20:00Z
+Unblinded email,Blinded data shared in internal meeting notes,Site-184,major,resolved,2025-03-29T09:40:00Z
+Missing AE lab,Labs ordered but not collected for AE workup,Site-185,minor,open,2025-03-30T14:15:00Z
+Lab sample delayed,Genetic sample consent missing from tube,Site-186,minor,in_progress,2025-03-31T11:50:00Z
+Protocol deviation,Window of visit exceeded by 2 days,Site-187,major,open,2025-04-01T16:05:00Z
+Informed consent error,Re consent not obtained after protocol amendment,Site-188,critical,open,2025-04-02T08:35:00Z
+IP accountability gap,IP storage location not documented,Site-189,major,in_progress,2025-04-03T10:15:00Z
+Visit window missed,Follow up missed entirely for subject 089,Site-190,critical,open,2025-04-04T13:30:00Z
+Data query unresolved,Height measurement unit mismatch,Site-191,minor,open,2025-04-05T09:55:00Z
+SAE reporting delay,Pneumonia SAE reported after discharge,Site-192,major,in_progress,2025-04-06T12:40:00Z
+Medication error,Subject took concomitant med during fasting,Site-193,major,open,2025-04-07T15:10:00Z
+Signature missing,Subject signature missing on consent addendum,Site-194,minor,resolved,2025-04-08T08:45:00Z
+Eligibility criteria not met,ECG abnormality excludes per protocol,Site-195,major,open,2025-04-09T11:00:00Z
+Randomization error,Block size compromised in IRT,Site-196,critical,open,2025-04-10T14:20:00Z
+Source doc mismatch,Laboratory normal range used incorrectly,Site-197,minor,in_progress,2025-04-11T09:35:00Z
+Training certificate expired,Data manager HIPAA cert expired,Site-198,major,open,2025-04-12T12:50:00Z
+Delegation log outdated,PI vacation coverage not documented,Site-199,minor,open,2025-04-13T16:30:00Z
+IRB approval lapsed,Site initiation without final IRB letter,Site-200,major,resolved,2025-04-14T08:05:00Z
+Missing consent form,Consent form missing witness signature,Site-201,major,open,2025-04-15T10:45:00Z
+Late visit,Week 1 visit delayed by 4 days,Site-202,minor,open,2025-04-16T13:10:00Z
+Drug temp excursion,Monitoring device battery failure logged,Site-203,critical,in_progress,2025-04-17T07:55:00Z
+Unblinded email,Treatment code visible in email attachment,Site-204,major,resolved,2025-04-18T09:20:00Z
+Missing AE log,AE resolution date not captured,Site-205,minor,open,2025-04-19T14:35:00Z
+Lab sample delayed,Frozen sample thawed during customs hold,Site-206,major,in_progress,2025-04-20T11:05:00Z
+Protocol deviation,Visit procedure skipped due to holiday,Site-207,major,open,2025-04-21T16:40:00Z
+Informed consent error,Consent process conducted by unauthorized staff,Site-208,critical,open,2025-04-22T08:15:00Z
+IP accountability gap,Drug destruction log not signed by PI,Site-209,major,open,2025-04-23T10:50:00Z
+Visit window missed,PK sampling outside required timeframe,Site-210,critical,in_progress,2025-04-24T13:25:00Z
+Data query unresolved,Pregnancy test result not entered,Site-211,major,open,2025-04-25T09:40:00Z
+SAE reporting delay,Fall SAE with fracture reported late,Site-212,critical,open,2025-04-26T12:15:00Z
+Medication error,Infusion rate set incorrectly per protocol,Site-213,critical,in_progress,2025-04-27T15:50:00Z
+Signature missing,CRC signature missing on AE page,Site-214,minor,open,2025-04-28T08:30:00Z
+Eligibility criteria not met,Concurrent clinical trial participation,Site-215,major,open,2025-04-29T11:45:00Z
+Randomization error,Subject randomized to closed cohort,Site-216,critical,open,2025-04-30T14:00:00Z
+Source doc mismatch,Medication strength recorded incorrectly,Site-217,minor,resolved,2025-05-01T09:15:00Z
+Training certificate expired,Phlebotomy certification lapsed,Site-218,major,in_progress,2025-05-02T12:30:00Z
+Delegation log outdated,Sub I role transition not documented,Site-219,minor,open,2025-05-03T16:05:00Z
+IRB approval lapsed,Annual report submitted past deadline,Site-220,major,open,2025-05-04T08:50:00Z
+Missing consent form,Consent form missing site stamp,Site-221,major,open,2025-05-05T10:20:00Z
+Late visit,Week 8 visit occurred 6 days late,Site-222,minor,in_progress,2025-05-06T13:35:00Z
+Drug temp excursion,IP exposed to direct sunlight in clinic,Site-223,critical,open,2025-05-07T07:45:00Z
+Unblinded email,Unblinded pharmacy report emailed broadly,Site-224,major,resolved,2025-05-08T09:10:00Z
+Missing AE log,AE severity grading missing,Site-225,minor,open,2025-05-09T14:55:00Z
+Lab sample delayed,Sample chain of custody form missing,Site-226,minor,in_progress,2025-05-10T11:30:00Z
+Protocol deviation,Required ECG not performed at visit,Site-227,major,open,2025-05-11T16:20:00Z
+Informed consent error,Consent not updated after new safety info,Site-228,critical,open,2025-05-12T08:40:00Z
+IP accountability gap,IP storage temp log missing weekends,Site-229,major,in_progress,2025-05-13T10:05:00Z
+Visit window missed,End of treatment visit missed,Site-230,critical,open,2025-05-14T13:50:00Z
+Data query unresolved,Smoking status query pending response,Site-231,minor,open,2025-05-15T09:25:00Z
+SAE reporting delay,Stroke SAE reported 48 hours post event,Site-232,critical,in_progress,2025-05-16T12:00:00Z
+Medication error,Subject self administered IP incorrectly,Site-233,major,open,2025-05-17T15:35:00Z
+Signature missing,PI signature missing on drug accountability,Site-234,minor,resolved,2025-05-18T08:10:00Z
+Eligibility criteria not met,History of malignancy within 5 years,Site-235,major,open,2025-05-19T11:40:00Z
+Randomization error,Randomization number reused,Site-236,critical,open,2025-05-20T14:15:00Z
+Source doc mismatch,Visit date mismatched across forms,Site-237,minor,in_progress,2025-05-21T09:50:00Z
+Training certificate expired,IRB member training outdated,Site-238,major,open,2025-05-22T12:05:00Z
+Delegation log outdated,Staff termination not reflected in log,Site-239,minor,open,2025-05-23T16:45:00Z
+IRB approval lapsed,Protocol deviation report overdue,Site-240,major,in_progress,2025-05-24T08:30:00Z
+Missing consent form,Consent form missing subject initials,Site-241,major,open,2025-05-25T10:15:00Z
+Late visit,Week 10 visit delayed by 2 days,Site-242,minor,open,2025-05-26T13:20:00Z
+Drug temp excursion,Backup generator failed during temp excursion,Site-243,critical,open,2025-05-27T07:10:00Z
+Unblinded email,Treatment assignment visible in file name,Site-244,major,resolved,2025-05-28T09:45:00Z
+Missing AE lab,AE follow up labs not drawn,Site-245,minor,open,2025-05-29T14:00:00Z
+Lab sample delayed,Sample mislabeled with wrong subject ID,Site-246,major,in_progress,2025-05-30T11:15:00Z
+Protocol deviation,Required concomitant med washout not met,Site-247,critical,open,2025-05-31T16:30:00Z
+Informed consent error,Consent signed by legally authorized representative incorrectly,Site-248,critical,open,2025-06-01T08:20:00Z
+IP accountability gap,IP returned with broken seals,Site-249,major,open,2025-06-02T10:55:00Z
+Visit window missed,Screening rescreen not documented,Site-250,minor,resolved,2025-06-03T13:40:00Z
+Data query unresolved,Alcohol use frequency unclear,Site-251,minor,open,2025-06-04T09:05:00Z
+SAE reporting delay,Seizure SAE reported after routine follow up,Site-252,critical,in_progress,2025-06-05T12:30:00Z
+Medication error,IV bag spiked incorrectly,Site-253,critical,open,2025-06-06T15:00:00Z
+Signature missing,Pharmacy signature missing on receipt,Site-254,minor,open,2025-06-07T08:45:00Z
+Eligibility criteria not met,Current use of CYP3A4 inhibitor,Site-255,major,in_progress,2025-06-08T11:20:00Z
+Randomization error,Subject randomized before IRT training,Site-256,critical,open,2025-06-09T14:45:00Z
+Source doc mismatch,AE outcome recorded as recovered prematurely,Site-257,minor,open,2025-06-10T09:30:00Z
+Training certificate expired,Medical monitor training lapsed,Site-258,major,open,2025-06-11T12:55:00Z
+Delegation log outdated,Consultant role added without approval,Site-259,minor,resolved,2025-06-12T16:10:00Z
+IRB approval lapsed,Continuing review not submitted on time,Site-260,major,open,2025-06-13T08:00:00Z
+Missing consent form,Consent form missing site IRB stamp,Site-261,major,in_progress,2025-06-14T10:40:00Z
+Late visit,Week 16 visit occurred 5 days late,Site-262,minor,open,2025-06-15T13:15:00Z
+Drug temp excursion,Temp excursion during IP transport to clinic,Site-263,critical,open,2025-06-16T07:35:00Z
+Unblinded email,Blinded list shared via unsecure channel,Site-264,major,resolved,2025-06-17T09:20:00Z
+Missing AE log,AE causality assessment not documented,Site-265,minor,open,2025-06-18T14:50:00Z
+Lab sample delayed,Blood sample clotted before centrifuge,Site-266,minor,in_progress,2025-06-19T11:05:00Z
+Protocol deviation,Required imaging not performed,Site-267,major,open,2025-06-20T16:40:00Z
+Informed consent error,Consent process conducted via video without recording,Site-268,critical,open,2025-06-21T08:10:00Z
+IP accountability gap,IP temperature log missing calibration date,Site-269,major,open,2025-06-22T10:25:00Z
+Visit window missed,Week 20 visit outside acceptable range,Site-270,critical,in_progress,2025-06-23T13:00:00Z
+Data query unresolved,BMI calculation mismatch in EDC,Site-271,minor,open,2025-06-24T09:35:00Z
+SAE reporting delay,Anaphylaxis SAE reported after discharge,Site-272,critical,open,2025-06-25T12:10:00Z
+Medication error,Wrong patient received scheduled dose,Site-273,critical,open,2025-06-26T15:45:00Z
+Signature missing,CRC signature missing on lab form,Site-274,minor,resolved,2025-06-27T08:50:00Z
+Eligibility criteria not met,Active autoimmune disease per exclusion,Site-275,major,in_progress,2025-06-28T11:25:00Z
+Randomization error,IRT system error caused duplicate assignment,Site-276,critical,open,2025-06-29T14:00:00Z
+Source doc mismatch,Concomitant med dose recorded in mg not mL,Site-277,minor,open,2025-06-30T09:15:00Z
+Training certificate expired,Study nurse certification expired,Site-278,major,open,2025-07-01T12:40:00Z
+Delegation log outdated,Temporary coordinator not added,Site-279,minor,open,2025-07-02T16:25:00Z
+IRB approval lapsed,Amendment implemented without approval,Site-280,major,resolved,2025-07-03T08:05:00Z
+Missing consent form,Consent form missing page 3,Site-281,major,open,2025-07-04T10:50:00Z
+Late visit,Week 4 visit delayed by 3 days,Site-282,minor,in_progress,2025-07-05T13:30:00Z
+Drug temp excursion,IP stored next to heat vent,Site-283,critical,open,2025-07-06T07:20:00Z
+Unblinded email,Treatment arm noted in clinical notes email,Site-284,major,resolved,2025-07-07T09:55:00Z
+Missing AE log,AE action taken not specified,Site-285,minor,open,2025-07-08T14:10:00Z
+Lab sample delayed,Urine sample volume insufficient,Site-286,minor,open,2025-07-09T11:45:00Z
+Protocol deviation,Required vital sign not measured,Site-287,major,in_progress,2025-07-10T16:00:00Z
+Informed consent error,Consent not translated for subject,Site-288,critical,open,2025-07-11T08:35:00Z
+IP accountability gap,IP dispensing date not logged,Site-289,major,open,2025-07-12T10:00:00Z
+Visit window missed,Follow up visit scheduled incorrectly,Site-290,minor,resolved,2025-07-13T13:15:00Z
+Data query unresolved,Subject age discrepancy flagged,Site-291,minor,open,2025-07-14T09:40:00Z
+SAE reporting delay,Myocardial infarction SAE reported late,Site-292,critical,open,2025-07-15T12:20:00Z
+Medication error,Diluent used incorrectly for reconstitution,Site-293,critical,in_progress,2025-07-16T15:50:00Z
+Signature missing,PI signature missing on consent log,Site-294,minor,open,2025-07-17T08:25:00Z
+Eligibility criteria not met,QTc prolongation at baseline,Site-295,major,open,2025-07-18T11:50:00Z
+Randomization error,Subject randomized without site activation,Site-296,critical,open,2025-07-19T14:30:00Z
+Source doc mismatch,AE start date recorded as visit date,Site-297,minor,in_progress,2025-07-20T09:05:00Z
+Training certificate expired,Data entry staff GCP cert lapsed,Site-298,major,open,2025-07-21T12:15:00Z
+Delegation log outdated,PI vacation dates not logged,Site-299,minor,open,2025-07-22T16:40:00Z
+IRB approval lapsed,Safety report not submitted timely,Site-300,major,resolved,2025-07-23T08:10:00Z
+Missing consent form,Consent form missing subject DOB,Site-301,major,open,2025-07-24T10:35:00Z
+Late visit,Week 14 visit occurred 4 days late,Site-302,minor,open,2025-07-25T13:00:00Z
+Drug temp excursion,IP exposed to freezing temp overnight,Site-303,critical,in_progress,2025-07-26T07:50:00Z
+Unblinded email,Unblinded pharmacy report in shared drive,Site-304,major,resolved,2025-07-27T09:25:00Z
+Missing AE lab,AE workup lab not ordered,Site-305,minor,open,2025-07-28T14:40:00Z
+Lab sample delayed,Sample shipped without dry ice,Site-306,major,open,2025-07-29T11:55:00Z
+Protocol deviation,Required fasting lab not collected,Site-307,critical,open,2025-07-30T16:15:00Z
+Informed consent error,Consent signed by minor without assent,Site-308,critical,in_progress,2025-07-31T08:45:00Z
+IP accountability gap,IP return shipment not tracked,Site-309,major,open,2025-08-01T10:10:00Z
+Visit window missed,Week 28 visit outside window,Site-310,minor,resolved,2025-08-02T13:45:00Z
+Data query unresolved,Height unit conversion error,Site-311,minor,open,2025-08-03T09:20:00Z
+SAE reporting delay,Surgical SAE reported post procedure,Site-312,critical,open,2025-08-04T12:55:00Z
+Medication error,Subject missed dose due to scheduling error,Site-313,major,in_progress,2025-08-05T15:10:00Z
+Signature missing,Pharmacist signature missing on destruction,Site-314,minor,open,2025-08-06T08:30:00Z
+Eligibility criteria not met,Recent antibiotic use within 14 days,Site-315,major,open,2025-08-07T11:05:00Z
+Randomization error,Stratification factor not applied,Site-316,critical,open,2025-08-08T14:25:00Z
+Source doc mismatch,Medication route recorded incorrectly,Site-317,minor,in_progress,2025-08-09T09:50:00Z
+Training certificate expired,Study coordinator HIPAA cert expired,Site-318,major,open,2025-08-10T12:30:00Z
+Delegation log outdated,Temporary phlebotomist not logged,Site-319,minor,open,2025-08-11T16:05:00Z
+IRB approval lapsed,Annual renewal submitted late,Site-320,major,resolved,2025-08-12T08:40:00Z
+Missing consent form,Consent form missing site contact,Site-321,major,in_progress,2025-08-13T10:55:00Z
+Late visit,Week 6 visit delayed by 2 days,Site-322,minor,open,2025-08-14T13:20:00Z
+Drug temp excursion,IP stored above recommended humidity,Site-323,critical,open,2025-08-15T07:15:00Z
+Unblinded email,Treatment assignment visible in CC field,Site-324,major,resolved,2025-08-16T09:35:00Z
+Missing AE log,AE severity not graded per CTCAE,Site-325,minor,open,2025-08-17T14:50:00Z
+Lab sample delayed,Sample label smudged and unreadable,Site-326,minor,in_progress,2025-08-18T11:25:00Z
+Protocol deviation,Required physical exam not performed,Site-327,major,open,2025-08-19T16:45:00Z
+Informed consent error,Consent process rushed per investigator note,Site-328,critical,open,2025-08-20T08:05:00Z
+IP accountability gap,IP storage area not restricted,Site-329,major,open,2025-08-21T10:40:00Z
+Visit window missed,Week 22 visit missed entirely,Site-330,critical,in_progress,2025-08-22T13:55:00Z
+Data query unresolved,Weight loss query pending clarification,Site-331,minor,open,2025-08-23T09:10:00Z
+SAE reporting delay,Syncope SAE reported 3 days late,Site-332,critical,open,2025-08-24T12:35:00Z
+Medication error,Infusion pump settings incorrect,Site-333,critical,open,2025-08-25T15:05:00Z
+Signature missing,PI signature missing on safety report,Site-334,minor,resolved,2025-08-26T08:55:00Z
+Eligibility criteria not met,Concurrent NSAID use not documented,Site-335,major,open,2025-08-27T11:30:00Z
+Randomization error,Subject randomized to inactive site,Site-336,critical,open,2025-08-28T14:15:00Z
+Source doc mismatch,Lab normal range mismatched to reference,Site-337,minor,in_progress,2025-08-29T09:45:00Z
+Training certificate expired,IRB secretary training lapsed,Site-338,major,open,2025-08-30T12:00:00Z
+Delegation log outdated,Consultant removal not documented,Site-339,minor,open,2025-08-31T16:20:00Z
+IRB approval lapsed,Protocol deviation not reported to IRB,Site-340,major,resolved,2025-09-01T08:30:00Z
+Missing consent form,Consent form missing witness DOB,Site-341,major,open,2025-09-02T10:15:00Z
+Late visit,Week 18 visit delayed by 5 days,Site-342,minor,in_progress,2025-09-03T13:40:00Z
+Drug temp excursion,IP exposed to temperature fluctuation during move,Site-343,critical,open,2025-09-04T07:05:00Z
+Unblinded email,Treatment code mentioned in subject chart email,Site-344,major,resolved,2025-09-05T09:50:00Z
+Missing AE log,AE action taken not aligned with protocol,Site-345,minor,open,2025-09-06T14:25:00Z
+Lab sample delayed,Sample arrived with broken vial,Site-346,major,open,2025-09-07T11:10:00Z
+Protocol deviation,Required patient reported outcome missed,Site-347,critical,in_progress,2025-09-08T16:35:00Z
+Informed consent error,Consent not updated after new formulation,Site-348,critical,open,2025-09-09T08:20:00Z
+IP accountability gap,IP count discrepancy unexplained,Site-349,major,open,2025-09-10T10:05:00Z
+Visit window missed,Follow up window exceeded by 3 days,Site-350,minor,resolved,2025-09-11T13:25:00Z
+Data query unresolved,Smoking pack years calculation unclear,Site-351,minor,open,2025-09-12T09:00:00Z
+SAE reporting delay,Pneumonitis SAE reported after scan,Site-352,critical,open,2025-09-13T12:45:00Z
+Medication error,Wrong diluent volume used,Site-353,critical,in_progress,2025-09-14T15:30:00Z
+Signature missing,CRC signature missing on visit log,Site-354,minor,open,2025-09-15T08:15:00Z
+Eligibility criteria not met,Active infection requiring antibiotics,Site-355,major,open,2025-09-16T11:50:00Z
+Randomization error,IRT timeout caused manual override,Site-356,critical,open,2025-09-17T14:10:00Z
+Source doc mismatch,AE outcome recorded inconsistently,Site-357,minor,in_progress,2025-09-18T09:35:00Z
+Training certificate expired,Medical monitor delegation log expired,Site-358,major,open,2025-09-19T12:20:00Z
+Delegation log outdated,Temporary staff role transition missing,Site-359,minor,open,2025-09-20T16:55:00Z
+IRB approval lapsed,Safety amendment not approved prior,Site-360,major,resolved,2025-09-21T08:00:00Z
+Missing consent form,Consent form missing site protocol number,Site-361,major,open,2025-09-22T10:45:00Z
+Late visit,Week 8 visit occurred 4 days late,Site-362,minor,in_progress,2025-09-23T13:15:00Z
+Drug temp excursion,IP stored near open window in summer,Site-363,critical,open,2025-09-24T07:40:00Z
+Unblinded email,Blinded data attached to wrong email,Site-364,major,resolved,2025-09-25T09:05:00Z
+Missing AE lab,AE lab result not filed in source,Site-365,minor,open,2025-09-26T14:30:00Z
+Lab sample delayed,Sample shipped via non approved courier,Site-366,major,open,2025-09-27T11:55:00Z
+Protocol deviation,Required imaging review not documented,Site-367,critical,in_progress,2025-09-28T16:10:00Z
+Informed consent error,Consent process conducted by untrained staff,Site-368,critical,open,2025-09-29T08:50:00Z
+IP accountability gap,IP storage temp calibration overdue,Site-369,major,open,2025-09-30T10:25:00Z
+Visit window missed,Week 12 visit scheduled incorrectly,Site-370,minor,resolved,2025-10-01T13:05:00Z
+Data query unresolved,Body mass index query open 15 days,Site-371,minor,open,2025-10-02T09:40:00Z
+SAE reporting delay,Fracture SAE reported after clinic visit,Site-372,critical,open,2025-10-03T12:20:00Z
+Medication error,Subject double dosed due to confusion,Site-373,critical,open,2025-10-04T15:45:00Z
+Signature missing,Pharmacy signature missing on return log,Site-374,minor,in_progress,2025-10-05T08:10:00Z
+Eligibility criteria not met,Current participation in other trial,Site-375,major,open,2025-10-06T11:35:00Z
+Randomization error,Subject randomized before site go live,Site-376,critical,open,2025-10-07T14:50:00Z
+Source doc mismatch,Medication frequency recorded incorrectly,Site-377,minor,open,2025-10-08T09:15:00Z
+Training certificate expired,Site coordinator training lapsed,Site-378,major,resolved,2025-10-09T12:00:00Z
+Delegation log outdated,PI delegation log not reviewed quarterly,Site-379,minor,open,2025-10-10T16:25:00Z
+IRB approval lapsed,Annual review submission delayed,Site-380,major,in_progress,2025-10-11T08:40:00Z
+Missing consent form,Consent form missing subject address,Site-381,major,open,2025-10-12T10:05:00Z
+Late visit,Week 20 visit delayed by 6 days,Site-382,minor,open,2025-10-13T13:30:00Z
+Drug temp excursion,IP exposed to direct AC vent draft,Site-383,critical,open,2025-10-14T07:55:00Z
+Unblinded email,Treatment assignment visible in email subject,Site-384,major,resolved,2025-10-15T09:20:00Z
+Missing AE log,AE relationship to IP not assessed,Site-385,minor,open,2025-10-16T14:45:00Z
+Lab sample delayed,Sample temperature log missing during transit,Site-386,major,in_progress,2025-10-17T11:10:00Z
+Protocol deviation,Required concomitant med not documented,Site-387,critical,open,2025-10-18T16:35:00Z
+Informed consent error,Consent not re signed after major amendment,Site-388,critical,open,2025-10-19T08:25:00Z
+IP accountability gap,IP destruction certificate missing,Site-389,major,open,2025-10-20T10:50:00Z
+Visit window missed,Week 26 visit outside acceptable range,Site-390,minor,resolved,2025-10-21T13:15:00Z
+Data query unresolved,Alcohol use query pending verification,Site-391,minor,open,2025-10-22T09:00:00Z
+SAE reporting delay,Cardiac arrest SAE reported 36 hours late,Site-392,critical,open,2025-10-23T12:40:00Z
+Medication error,Infusion line not primed correctly,Site-393,critical,in_progress,2025-10-24T15:05:00Z
+Signature missing,PI signature missing on drug receipt,Site-394,minor,open,2025-10-25T08:35:00Z
+Eligibility criteria not met,Uncontrolled hypertension at screening,Site-395,major,open,2025-10-26T11:50:00Z
+Randomization error,Subject randomized without proper stratification,Site-396,critical,open,2025-10-27T14:25:00Z
+Source doc mismatch,Visit time recorded incorrectly,Site-397,minor,in_progress,2025-10-28T09:45:00Z
+Training certificate expired,Pharmacy staff GCP cert expired,Site-398,major,open,2025-10-29T12:10:00Z
+Delegation log outdated,Temporary PI not documented,Site-399,minor,open,2025-10-30T16:55:00Z
+IRB approval lapsed,Safety report not filed with IRB,Site-400,major,resolved,2025-10-31T08:15:00Z
+Missing consent form,Consent form missing site PI name,Site-401,major,in_progress,2025-11-01T10:30:00Z
+Late visit,Week 10 visit delayed by 3 days,Site-402,minor,open,2025-11-02T13:05:00Z
+Drug temp excursion,IP stored above 25C for 8 hours,Site-403,critical,open,2025-11-03T07:45:00Z
+Unblinded email,Treatment code visible in forwarded message,Site-404,major,resolved,2025-11-04T09:15:00Z
+Missing AE log,AE resolution date missing from log,Site-405,minor,open,2025-11-05T14:20:00Z
+Lab sample delayed,Sample mislabeled with wrong time point,Site-406,major,open,2025-11-06T11:40:00Z
+Protocol deviation,Required fasting period not adhered to,Site-407,critical,in_progress,2025-11-07T16:00:00Z
+Informed consent error,Consent signed without adequate explanation,Site-408,critical,open,2025-11-08T08:10:00Z
+IP accountability gap,IP storage area access log missing,Site-409,major,open,2025-11-09T10:45:00Z
+Visit window missed,Week 4 visit scheduled outside window,Site-410,minor,resolved,2025-11-10T13:50:00Z
+Data query unresolved,Subject race ethnicity query open,Site-411,minor,open,2025-11-11T09:25:00Z
+SAE reporting delay,GI bleed SAE reported after discharge,Site-412,critical,open,2025-11-12T12:55:00Z
+Medication error,Wrong patient chart used for dosing,Site-413,critical,open,2025-11-13T15:30:00Z
+Signature missing,CRC signature missing on CRF page 8,Site-414,minor,in_progress,2025-11-14T08:00:00Z
+Eligibility criteria not met,Recent blood transfusion within 3 months,Site-415,major,open,2025-11-15T11:20:00Z
+Randomization error,IRT system error during weekend,Site-416,critical,in_progress,2025-11-16T14:40:00Z
+Source doc mismatch,AE severity changed without rationale,Site-417,minor,open,2025-11-17T09:10:00Z
+Training certificate expired,Study nurse HIPAA training expired,Site-418,major,open,2025-11-18T12:30:00Z
+Delegation log outdated,Pharmacy delegation not updated,Site-419,minor,open,2025-11-19T16:05:00Z
+IRB approval lapsed,Protocol deviation not reported timely,Site-420,major,resolved,2025-11-20T08:25:00Z
+Missing consent form,Consent form missing witness signature,Site-421,major,open,2025-11-21T10:55:00Z
+Late visit,Week 16 visit delayed by 4 days,Site-422,minor,open,2025-11-22T13:20:00Z
+Drug temp excursion,IP exposed to humidity during unpacking,Site-423,critical,open,2025-11-23T07:35:00Z
+Unblinded email,Treatment assignment noted in clinical summary,Site-424,major,resolved,2025-11-24T09:50:00Z
+Missing AE log,AE action taken not documented,Site-425,minor,in_progress,2025-11-25T14:15:00Z
+Lab sample delayed,Sample arrived with incorrect label format,Site-426,major,open,2025-11-26T11:00:00Z
+Protocol deviation,Required patient diary not collected,Site-427,critical,open,2025-11-27T16:40:00Z
+Informed consent error,Consent process conducted in noisy environment,Site-428,critical,in_progress,2025-11-28T08:45:00Z
+IP accountability gap,IP return shipment weight discrepancy,Site-429,major,open,2025-11-29T10:10:00Z
+Visit window missed,Week 24 visit missed per schedule,Site-430,minor,resolved,2025-11-30T13:35:00Z
+Data query unresolved,Medical history query pending,Site-431,minor,open,2025-12-01T09:50:00Z
+SAE reporting delay,Respiratory failure SAE reported late,Site-432,critical,open,2025-12-02T12:15:00Z
+Medication error,IV bag connected incorrectly,Site-433,critical,open,2025-12-03T15:40:00Z
+Signature missing,Pharmacy signature missing on log,Site-434,minor,in_progress,2025-12-04T08:20:00Z
+Eligibility criteria not met,Active peptic ulcer disease,Site-435,major,open,2025-12-05T11:45:00Z
+Randomization error,Subject randomized to wrong cohort,Site-436,critical,in_progress,2025-12-06T14:00:00Z
+Source doc mismatch,Lab value transposed in source,Site-437,minor,open,2025-12-07T09:25:00Z
+Training certificate expired,CRC GCP certification expired,Site-438,major,open,2025-12-08T12:50:00Z
+Delegation log outdated,Temporary staff role not logged,Site-439,minor,open,2025-12-09T16:15:00Z
+IRB approval lapsed,Annual review overdue by 10 days,Site-440,major,resolved,2025-12-10T08:35:00Z
+Missing consent form,Consent form missing subject phone,Site-441,major,open,2025-12-11T10:00:00Z
+Late visit,Week 22 visit delayed by 5 days,Site-442,minor,open,2025-12-12T13:25:00Z
+Drug temp excursion,IP stored near heating unit,Site-443,critical,open,2025-12-13T07:50:00Z
+Unblinded email,Treatment code visible in attachment name,Site-444,major,resolved,2025-12-14T09:10:00Z
+Missing AE log,AE onset date missing,Site-445,minor,in_progress,2025-12-15T14:40:00Z
+Lab sample delayed,Sample shipped without proper packaging,Site-446,major,open,2025-12-16T11:55:00Z
+Protocol deviation,Required concomitant med not withheld,Site-447,critical,open,2025-12-17T16:20:00Z
+Informed consent error,Consent not updated after new risk info,Site-448,critical,open,2025-12-18T08:05:00Z
+IP accountability gap,IP storage temp monitor not calibrated,Site-449,major,in_progress,2025-12-19T10:30:00Z
+Visit window missed,Week 28 visit outside acceptable range,Site-450,minor,resolved,2025-12-20T13:00:00Z
+Data query unresolved,Concomitant med start date unclear,Site-451,minor,open,2025-12-21T09:35:00Z
+SAE reporting delay,Sepsis SAE reported after ICU admission,Site-452,critical,open,2025-12-22T12:45:00Z
+Medication error,Diluent added too quickly to vial,Site-453,critical,open,2025-12-23T15:10:00Z
+Signature missing,PI signature missing on AE log,Site-454,minor,open,2025-12-24T08:50:00Z
+Eligibility criteria not met,Recent major surgery within 6 months,Site-455,major,in_progress,2025-12-25T11:15:00Z
+Randomization error,Subject randomized before IRB approval,Site-456,critical,open,2025-12-26T14:30:00Z
+Source doc mismatch,AE outcome recorded incorrectly,Site-457,minor,open,2025-12-27T09:05:00Z
+Training certificate expired,Phlebotomist GCP cert lapsed,Site-458,major,open,2025-12-28T12:20:00Z
+Delegation log outdated,Consultant role transition missing,Site-459,minor,open,2025-12-29T16:55:00Z
+IRB approval lapsed,Safety report delayed submission,Site-460,major,resolved,2025-12-30T08:40:00Z
+Missing consent form,Consent form missing site address,Site-461,major,open,2025-12-31T10:25:00Z
+Late visit,Week 6 visit delayed by 2 days,Site-462,minor,open,2026-01-01T13:10:00Z
+Drug temp excursion,IP exposed to freezing temp in transit,Site-463,critical,in_progress,2026-01-02T07:30:00Z
+Unblinded email,Treatment assignment mentioned in notes,Site-464,major,resolved,2026-01-03T09:45:00Z
+Missing AE log,AE severity not documented per scale,Site-465,minor,open,2026-01-04T14:00:00Z
+Lab sample delayed,Sample mislabeled with wrong visit,Site-466,major,open,2026-01-05T11:30:00Z
+Protocol deviation,Required vital signs not recorded,Site-467,critical,open,2026-01-06T16:45:00Z
+Informed consent error,Consent process conducted without privacy,Site-468,critical,open,2026-01-07T08:15:00Z
+IP accountability gap,IP storage area not locked,Site-469,major,in_progress,2026-01-08T10:50:00Z
+Visit window missed,Week 14 visit scheduled incorrectly,Site-470,minor,resolved,2026-01-09T13:25:00Z
+Data query unresolved,Subject weight query pending,Site-471,minor,open,2026-01-10T09:40:00Z
+SAE reporting delay,Acute renal failure SAE reported late,Site-472,critical,open,2026-01-11T12:05:00Z
+Medication error,Infusion rate set too high,Site-473,critical,open,2026-01-12T15:30:00Z
+Signature missing,CRC signature missing on lab form,Site-474,minor,in_progress,2026-01-13T08:00:00Z
+Eligibility criteria not met,Active liver disease per exclusion,Site-475,major,open,2026-01-14T11:15:00Z
+Randomization error,IRT system timeout during randomization,Site-476,critical,in_progress,2026-01-15T14:45:00Z
+Source doc mismatch,Medication route recorded incorrectly,Site-477,minor,open,2026-01-16T09:20:00Z
+Training certificate expired,Study coordinator training lapsed,Site-478,major,open,2026-01-17T12:35:00Z
+Delegation log outdated,PI vacation coverage not logged,Site-479,minor,open,2026-01-18T16:10:00Z
+IRB approval lapsed,Protocol amendment not approved,Site-480,major,resolved,2026-01-19T08:50:00Z
+Missing consent form,Consent form missing subject email,Site-481,major,open,2026-01-20T10:05:00Z
+Late visit,Week 18 visit delayed by 3 days,Site-482,minor,open,2026-01-21T13:30:00Z
+Drug temp excursion,IP stored above recommended temp,Site-483,critical,open,2026-01-22T07:20:00Z
+Unblinded email,Treatment code visible in email body,Site-484,major,resolved,2026-01-23T09:55:00Z
+Missing AE log,AE relationship to IP missing,Site-485,minor,in_progress,2026-01-24T14:20:00Z
+Lab sample delayed,Sample temperature out of range,Site-486,major,open,2026-01-25T11:45:00Z
+Protocol deviation,Required imaging not performed,Site-487,critical,open,2026-01-26T16:05:00Z
+Informed consent error,Consent not updated after new safety,Site-488,critical,open,2026-01-27T08:30:00Z
+IP accountability gap,IP count discrepancy unexplained,Site-489,major,in_progress,2026-01-28T10:55:00Z
+Visit window missed,Week 20 visit missed per schedule,Site-490,minor,resolved,2026-01-29T13:40:00Z
+Data query unresolved,Medical history query open 12 days,Site-491,minor,open,2026-01-30T09:15:00Z
+SAE reporting delay,Seizure SAE reported after discharge,Site-492,critical,open,2026-01-31T12:50:00Z
+Medication error,Wrong dose administered per error,Site-493,critical,open,2026-02-01T15:15:00Z
+Signature missing,Pharmacy signature missing on receipt,Site-494,minor,in_progress,2026-02-02T08:40:00Z
+Eligibility criteria not met,Uncontrolled diabetes per screening,Site-495,major,open,2026-02-03T11:05:00Z
+Randomization error,Subject randomized to inactive site,Site-496,critical,in_progress,2026-02-04T14:20:00Z
+Source doc mismatch,AE onset date mismatched,Site-497,minor,open,2026-02-05T09:35:00Z
+Training certificate expired,Medical monitor GCP expired,Site-498,major,open,2026-02-06T12:00:00Z
+Delegation log outdated,Temporary staff not added to log,Site-499,minor,open,2026-02-07T16:30:00Z
+IRB approval lapsed,Annual review submission overdue,Site-500,major,resolved,2026-02-08T08:10:00Z
+Missing consent form,Consent form missing witness name,Site-501,major,open,2026-02-09T10:45:00Z
+Late visit,Week 8 visit delayed by 4 days,Site-502,minor,open,2026-02-10T13:10:00Z
+Drug temp excursion,IP exposed to light during storage,Site-503,critical,open,2026-02-11T07:55:00Z
+Unblinded email,Treatment assignment visible in CC list,Site-504,major,resolved,2026-02-12T09:30:00Z
+Missing AE log,AE action taken not aligned,Site-505,minor,in_progress,2026-02-13T14:50:00Z
+Lab sample delayed,Sample shipped via non approved route,Site-506,major,open,2026-02-14T11:15:00Z
+Protocol deviation,Required fasting lab not collected,Site-507,critical,open,2026-02-15T16:40:00Z
+Informed consent error,Consent process conducted by untrained,Site-508,critical,open,2026-02-16T08:20:00Z
+IP accountability gap,IP storage temp log missing,Site-509,major,in_progress,2026-02-17T10:35:00Z
+Visit window missed,Week 12 visit outside window,Site-510,minor,resolved,2026-02-18T13:00:00Z
+Data query unresolved,Subject age query pending,Site-511,minor,open,2026-02-19T09:25:00Z
+SAE reporting delay,Pneumonia SAE reported late,Site-512,critical,open,2026-02-20T12:40:00Z
+Medication error,IV bag spiked incorrectly,Site-513,critical,open,2026-02-21T15:05:00Z
+Signature missing,PI signature missing on consent,Site-514,minor,in_progress,2026-02-22T08:50:00Z
+Eligibility criteria not met,Active autoimmune disease,Site-515,major,open,2026-02-23T11:25:00Z
+Randomization error,IRT timeout caused manual entry,Site-516,critical,open,2026-02-24T14:50:00Z
+Source doc mismatch,Lab normal range mismatch,Site-517,minor,open,2026-02-25T09:10:00Z
+Training certificate expired,Phlebotomist training expired,Site-518,major,open,2026-02-26T12:35:00Z
+Delegation log outdated,Consultant removal not logged,Site-519,minor,open,2026-02-27T16:00:00Z
+IRB approval lapsed,Safety report not submitted,Site-520,major,resolved,2026-02-28T08:45:00Z
+Missing consent form,Consent form missing subject signature,Site-521,major,open,2026-03-01T10:20:00Z
+Late visit,Week 24 visit delayed by 5 days,Site-522,minor,open,2026-03-02T13:45:00Z
+Drug temp excursion,IP stored near window in winter,Site-523,critical,in_progress,2026-03-03T07:10:00Z
+Unblinded email,Treatment code mentioned in email,Site-524,major,resolved,2026-03-04T09:40:00Z
+Missing AE log,AE severity not graded,Site-525,minor,open,2026-03-05T14:15:00Z
+Lab sample delayed,Sample arrived with broken seal,Site-526,major,open,2026-03-06T11:30:00Z
+Protocol deviation,Required physical exam missed,Site-527,critical,open,2026-03-07T16:50:00Z
+Informed consent error,Consent not updated after amendment,Site-528,critical,open,2026-03-08T08:05:00Z
+IP accountability gap,IP return shipment missing,Site-529,major,in_progress,2026-03-09T10:40:00Z
+Visit window missed,Week 16 visit missed,Site-530,minor,resolved,2026-03-10T13:55:00Z
+Data query unresolved,Height unit mismatch query,Site-531,minor,open,2026-03-11T09:30:00Z
+SAE reporting delay,Fracture SAE reported late,Site-532,critical,open,2026-03-12T12:10:00Z
+Medication error,Wrong diluent used,Site-533,critical,open,2026-03-13T15:35:00Z
+Signature missing,CRC signature missing on CRF,Site-534,minor,in_progress,2026-03-14T08:15:00Z
+Eligibility criteria not met,Recent chemotherapy within 3 months,Site-535,major,open,2026-03-15T11:50:00Z
+Randomization error,Subject randomized before activation,Site-536,critical,open,2026-03-16T14:05:00Z
+Source doc mismatch,Medication start date inconsistent,Site-537,minor,open,2026-03-17T09:45:00Z
+Training certificate expired,Site nurse GCP expired,Site-538,major,open,2026-03-18T12:20:00Z
+Delegation log outdated,PI delegation log not reviewed,Site-539,minor,open,2026-03-19T16:40:00Z
+IRB approval lapsed,Annual review delayed,Site-540,major,resolved,2026-03-20T08:30:00Z
+Missing consent form,Consent form missing site stamp,Site-541,major,open,2026-03-21T10:05:00Z
+Late visit,Week 10 visit delayed by 2 days,Site-542,minor,open,2026-03-22T13:20:00Z
+Drug temp excursion,IP exposed to humidity,Site-543,critical,open,2026-03-23T07:45:00Z
+Unblinded email,Treatment assignment visible in subject line,Site-544,major,resolved,2026-03-24T09:15:00Z
+Missing AE log,AE resolution date missing,Site-545,minor,in_progress,2026-03-25T14:30:00Z
+Lab sample delayed,Sample mislabeled with wrong ID,Site-546,major,open,2026-03-26T11:00:00Z
+Protocol deviation,Required concomitant med not logged,Site-547,critical,open,2026-03-27T16:15:00Z
+Informed consent error,Consent signed by unauthorized person,Site-548,critical,open,2026-03-28T08:50:00Z
+IP accountability gap,IP storage access log missing,Site-549,major,in_progress,2026-03-29T10:25:00Z
+Visit window missed,Week 28 visit outside range,Site-550,minor,resolved,2026-03-30T13:05:00Z
+Data query unresolved,Alcohol use query pending,Site-551,minor,open,2026-03-31T09:40:00Z
+SAE reporting delay,Cardiac event SAE reported late,Site-552,critical,open,2026-04-01T12:30:00Z
+Medication error,Infusion pump settings wrong,Site-553,critical,open,2026-04-02T15:50:00Z
+Signature missing,Pharmacy signature missing on log,Site-554,minor,in_progress,2026-04-03T08:20:00Z
+Eligibility criteria not met,Active infection present,Site-555,major,open,2026-04-04T11:45:00Z
+Randomization error,IRT system error during update,Site-556,critical,in_progress,2026-04-05T14:10:00Z
+Source doc mismatch,AE outcome recorded prematurely,Site-557,minor,open,2026-04-06T09:35:00Z
+Training certificate expired,Medical coordinator training lapsed,Site-558,major,open,2026-04-07T12:00:00Z
+Delegation log outdated,Temporary phlebotomist missing,Site-559,minor,open,2026-04-08T16:25:00Z
+IRB approval lapsed,Safety report overdue,Site-560,major,resolved,2026-04-09T08:05:00Z
+Missing consent form,Consent form missing witness DOB,Site-561,major,open,2026-04-10T10:40:00Z
+Late visit,Week 14 visit delayed by 3 days,Site-562,minor,open,2026-04-11T13:15:00Z
+Drug temp excursion,IP stored above max temp,Site-563,critical,open,2026-04-12T07:30:00Z
+Unblinded email,Treatment code visible in attachment,Site-564,major,resolved,2026-04-13T09:50:00Z
+Missing AE log,AE causality not assessed,Site-565,minor,in_progress,2026-04-14T14:05:00Z
+Lab sample delayed,Sample shipped without dry ice,Site-566,major,open,2026-04-15T11:20:00Z
+Protocol deviation,Required fasting not met,Site-567,critical,open,2026-04-16T16:40:00Z
+Informed consent error,Consent not re signed after change,Site-568,critical,open,2026-04-17T08:25:00Z
+IP accountability gap,IP destruction log missing,Site-569,major,in_progress,2026-04-18T10:55:00Z
+Visit window missed,Week 6 visit missed,Site-570,minor,resolved,2026-04-19T13:30:00Z
+Data query unresolved,Smoking status query open,Site-571,minor,open,2026-04-20T09:05:00Z
+SAE reporting delay,Stroke SAE reported late,Site-572,critical,open,2026-04-21T12:45:00Z
+Medication error,Wrong patient chart used,Site-573,critical,open,2026-04-22T15:20:00Z
+Signature missing,PI signature missing on lab form,Site-574,minor,in_progress,2026-04-23T08:50:00Z
+Eligibility criteria not met,Uncontrolled hypertension,Site-575,major,open,2026-04-24T11:10:00Z
+Randomization error,Subject randomized to wrong arm,Site-576,critical,open,2026-04-25T14:35:00Z
+Source doc mismatch,Visit date mismatched,Site-577,minor,open,2026-04-26T09:15:00Z
+Training certificate expired,Pharmacy staff GCP lapsed,Site-578,major,open,2026-04-27T12:40:00Z
+Delegation log outdated,Consultant transition missing,Site-579,minor,open,2026-04-28T16:00:00Z
+IRB approval lapsed,Protocol deviation not reported,Site-580,major,resolved,2026-04-29T08:35:00Z
+Missing consent form,Consent form missing subject initials,Site-581,major,open,2026-04-30T10:10:00Z
+Late visit,Week 18 visit delayed by 4 days,Site-582,minor,open,2026-05-01T13:45:00Z
+Drug temp excursion,IP exposed to temp fluctuation,Site-583,critical,in_progress,2026-05-02T07:05:00Z
+Unblinded email,Treatment assignment noted in email,Site-584,major,resolved,2026-05-03T09:30:00Z
+Missing AE log,AE action taken missing,Site-585,minor,open,2026-05-04T14:55:00Z
+Lab sample delayed,Sample label smudged,Site-586,major,open,2026-05-05T11:40:00Z
+Protocol deviation,Required ECG not performed,Site-587,critical,open,2026-05-06T16:20:00Z
+Informed consent error,Consent process rushed,Site-588,critical,open,2026-05-07T08:45:00Z
+IP accountability gap,IP storage temp monitor overdue,Site-589,major,in_progress,2026-05-08T10:20:00Z
+Visit window missed,Week 20 visit outside range,Site-590,minor,resolved,2026-05-09T13:55:00Z
+Data query unresolved,Medical history query pending,Site-591,minor,open,2026-05-10T09:25:00Z
+SAE reporting delay,GI bleed SAE reported late,Site-592,critical,open,2026-05-11T12:05:00Z
+Medication error,IV bag connected wrong,Site-593,critical,open,2026-05-12T15:40:00Z
+Signature missing,CRC signature missing on visit log,Site-594,minor,in_progress,2026-05-13T08:10:00Z
+Eligibility criteria not met,Active peptic ulcer,Site-595,major,open,2026-05-14T11:35:00Z
+Randomization error,IRT timeout during weekend,Site-596,critical,open,2026-05-14T14:00:00Z
+Source doc mismatch,Lab value transposed,Site-597,minor,open,2026-05-14T09:50:00Z
+Training certificate expired,CRC training expired,Site-598,major,open,2026-05-14T12:15:00Z
+Delegation log outdated,Temporary staff not logged,Site-599,minor,open,2026-05-14T16:30:00Z
+IRB approval lapsed,Annual review overdue,Site-600,major,resolved,2026-05-14T08:20:00Z
+Missing consent form,Consent form missing site contact,Site-601,major,open,2026-05-14T10:45:00Z
+Late visit,Week 22 visit delayed by 5 days,Site-602,minor,open,2026-05-14T13:10:00Z
+Drug temp excursion,IP stored near heat source,Site-603,critical,in_progress,2026-05-14T07:40:00Z
+Unblinded email,Treatment code visible in body,Site-604,major,resolved,2026-05-14T09:05:00Z
+Missing AE log,AE onset date missing,Site-605,minor,open,2026-05-14T14:25:00Z
+Lab sample delayed,Sample mislabeled with wrong time,Site-606,major,open,2026-05-14T11:50:00Z
+Protocol deviation,Required concomitant med logged late,Site-607,critical,open,2026-05-14T16:05:00Z
+Informed consent error,Consent not updated after risk change,Site-608,critical,open,2026-05-14T08:30:00Z
+IP accountability gap,IP count discrepancy noted,Site-609,major,in_progress,2026-05-14T10:15:00Z
+Visit window missed,Week 24 visit missed,Site-610,minor,resolved,2026-05-14T13:40:00Z
+Data query unresolved,Concomitant med query open,Site-611,minor,open,2026-05-14T09:00:00Z
+SAE reporting delay,Respiratory SAE reported late,Site-612,critical,open,2026-05-14T12:25:00Z
+Medication error,Diluent added incorrectly,Site-613,critical,open,2026-05-14T15:55:00Z
+Signature missing,Pharmacy signature missing,Site-614,minor,in_progress,2026-05-14T08:45:00Z
+Eligibility criteria not met,Recent surgery within 3 months,Site-615,major,open,2026-05-14T11:05:00Z
+Randomization error,Subject randomized before approval,Site-616,critical,in_progress,2026-05-14T14:20:00Z
+Source doc mismatch,AE outcome recorded wrong,Site-617,minor,open,2026-05-14T09:35:00Z
+Training certificate expired,Study nurse training lapsed,Site-618,major,open,2026-05-14T12:50:00Z
+Delegation log outdated,PI role transition missing,Site-619,minor,open,2026-05-14T16:10:00Z
+IRB approval lapsed,Safety report delayed,Site-620,major,resolved,2026-05-14T08:00:00Z
+Missing consent form,Consent form missing subject DOB,Site-621,major,open,2026-05-14T10:30:00Z
+Late visit,Week 26 visit delayed by 2 days,Site-622,minor,open,2026-05-14T13:55:00Z
+Drug temp excursion,IP exposed to humidity spike,Site-623,critical,open,2026-05-14T07:25:00Z
+Unblinded email,Treatment assignment in CC,Site-624,major,resolved,2026-05-14T09:40:00Z
+Missing AE log,AE severity not documented,Site-625,minor,in_progress,2026-05-14T14:00:00Z
+Lab sample delayed,Sample arrived without temp log,Site-626,major,open,2026-05-14T11:15:00Z
+Protocol deviation,Required fasting lab missed,Site-627,critical,open,2026-05-14T16:35:00Z
+Informed consent error,Consent signed by unauthorized staff,Site-628,critical,open,2026-05-14T08:10:00Z
+IP accountability gap,IP storage log incomplete,Site-629,major,open,2026-05-14T10:45:00Z
+Visit window missed,Week 28 visit outside window,Site-630,minor,resolved,2026-05-14T13:10:00Z
+Data query unresolved,Subject weight query open,Site-631,minor,open,2026-05-14T09:30:00Z
+SAE reporting delay,Acute event SAE reported late,Site-632,critical,open,2026-05-14T12:55:00Z
+Medication error,Infusion rate incorrect,Site-633,critical,open,2026-05-14T15:20:00Z
+Signature missing,PI signature missing on form,Site-634,minor,in_progress,2026-05-14T08:35:00Z
+Eligibility criteria not met,Active liver disease,Site-635,major,open,2026-05-14T11:50:00Z
+Randomization error,IRT system timeout,Site-636,critical,open,2026-05-14T14:05:00Z
+Source doc mismatch,Medication route mismatched,Site-637,minor,open,2026-05-14T09:20:00Z
+Training certificate expired,Phlebotomist GCP lapsed,Site-638,major,open,2026-05-14T12:40:00Z
+Delegation log outdated,Consultant addition missing,Site-639,minor,open,2026-05-14T16:25:00Z
+IRB approval lapsed,Protocol amendment delayed,Site-640,major,resolved,2026-05-14T08:50:00Z
+Missing consent form,Consent form missing witness signature,Site-641,major,open,2026-05-14T10:10:00Z
+Late visit,Week 4 visit delayed by 3 days,Site-642,minor,open,2026-05-14T13:35:00Z
+Drug temp excursion,IP stored above threshold,Site-643,critical,in_progress,2026-05-14T07:55:00Z
+Unblinded email,Treatment code visible in subject,Site-644,major,resolved,2026-05-14T09:25:00Z
+Missing AE log,AE resolution missing,Site-645,minor,open,2026-05-14T14:45:00Z
+Lab sample delayed,Sample mislabeled with wrong visit,Site-646,major,open,2026-05-14T11:00:00Z
+Protocol deviation,Required imaging missed,Site-647,critical,open,2026-05-14T16:15:00Z
+Informed consent error,Consent not updated after new info,Site-648,critical,open,2026-05-14T08:05:00Z
+IP accountability gap,IP count mismatch noted,Site-649,major,in_progress,2026-05-14T10:35:00Z
+Visit window missed,Week 8 visit missed,Site-650,minor,resolved,2026-05-14T13:00:00Z
+Data query unresolved,Height unit query pending,Site-651,minor,open,2026-05-14T09:45:00Z
+SAE reporting delay,Cardiac SAE reported late,Site-652,critical,open,2026-05-14T12:30:00Z
+Medication error,Wrong dose given,Site-653,critical,open,2026-05-14T15:45:00Z
+Signature missing,CRC signature missing on log,Site-654,minor,in_progress,2026-05-14T08:15:00Z
+Eligibility criteria not met,Uncontrolled diabetes,Site-655,major,open,2026-05-14T11:40:00Z
+Randomization error,Subject randomized to inactive,Site-656,critical,open,2026-05-14T14:50:00Z
+Source doc mismatch,Lab normal range error,Site-657,minor,open,2026-05-14T09:10:00Z
+Training certificate expired,Site coordinator training expired,Site-658,major,open,2026-05-14T12:05:00Z
+Delegation log outdated,PI delegation missing,Site-659,minor,open,2026-05-14T16:40:00Z
+IRB approval lapsed,Annual review delayed,Site-660,major,resolved,2026-05-14T08:25:00Z
+Missing consent form,Consent form missing site address,Site-661,major,open,2026-05-14T10:55:00Z
+Late visit,Week 10 visit delayed by 4 days,Site-662,minor,open,2026-05-14T13:20:00Z
+Drug temp excursion,IP exposed to light,Site-663,critical,open,2026-05-14T07:10:00Z
+Unblinded email,Treatment assignment noted,Site-664,major,resolved,2026-05-14T09:35:00Z
+Missing AE log,AE severity missing,Site-665,minor,in_progress,2026-05-14T14:10:00Z
+Lab sample delayed,Sample shipped incorrectly,Site-666,major,open,2026-05-14T11:45:00Z
+Protocol deviation,Required fasting not met,Site-667,critical,open,2026-05-14T16:25:00Z
+Informed consent error,Consent signed by wrong person,Site-668,critical,open,2026-05-14T08:40:00Z
+IP accountability gap,IP storage temp missing,Site-669,major,open,2026-05-14T10:20:00Z
+Visit window missed,Week 12 visit outside range,Site-670,minor,resolved,2026-05-14T13:45:00Z
+Data query unresolved,Smoking query open,Site-671,minor,open,2026-05-14T09:00:00Z
+SAE reporting delay,Fracture SAE reported late,Site-672,critical,open,2026-05-14T12:15:00Z
+Medication error,IV bag wrong,Site-673,critical,open,2026-05-14T15:30:00Z
+Signature missing,Pharmacy signature missing,Site-674,minor,in_progress,2026-05-14T08:50:00Z
+Eligibility criteria not met,Active autoimmune disease,Site-675,major,open,2026-05-14T11:25:00Z
+Randomization error,IRT timeout weekend,Site-676,critical,open,2026-05-14T14:35:00Z
+Source doc mismatch,AE outcome mismatched,Site-677,minor,open,2026-05-14T09:55:00Z
+Training certificate expired,Medical monitor training lapsed,Site-678,major,open,2026-05-14T12:45:00Z
+Delegation log outdated,Temporary staff missing,Site-679,minor,open,2026-05-14T16:05:00Z
+IRB approval lapsed,Safety report overdue,Site-680,major,resolved,2026-05-14T08:10:00Z
+Missing consent form,Consent form missing subject phone,Site-681,major,open,2026-05-14T10:40:00Z
+Late visit,Week 14 visit delayed by 2 days,Site-682,minor,open,2026-05-14T13:05:00Z
+Drug temp excursion,IP stored near vent,Site-683,critical,in_progress,2026-05-14T07:30:00Z
+Unblinded email,Treatment code in attachment,Site-684,major,resolved,2026-05-14T09:50:00Z
+Missing AE log,AE causality missing,Site-685,minor,open,2026-05-14T14:20:00Z
+Lab sample delayed,Sample arrived broken,Site-686,major,open,2026-05-14T11:35:00Z
+Protocol deviation,Required physical exam missed,Site-687,critical,open,2026-05-14T16:50:00Z
+Informed consent error,Consent process rushed,Site-688,critical,open,2026-05-14T08:20:00Z
+IP accountability gap,IP return shipment missing,Site-689,major,in_progress,2026-05-14T10:05:00Z
+Visit window missed,Week 16 visit missed,Site-690,minor,resolved,2026-05-14T13:30:00Z
+Data query unresolved,Medical history query open,Site-691,minor,open,2026-05-14T09:15:00Z
+SAE reporting delay,Pneumonia SAE reported late,Site-692,critical,open,2026-05-14T12:40:00Z
+Medication error,Diluent wrong,Site-693,critical,open,2026-05-14T15:05:00Z
+Signature missing,PI signature missing on CRF,Site-694,minor,in_progress,2026-05-14T08:30:00Z
+Eligibility criteria not met,Uncontrolled hypertension,Site-695,major,open,2026-05-14T11:55:00Z
+Randomization error,Subject randomized before go live,Site-696,critical,open,2026-05-14T14:10:00Z
+Source doc mismatch,Visit time mismatched,Site-697,minor,open,2026-05-14T09:40:00Z
+Training certificate expired,Pharmacy staff GCP expired,Site-698,major,open,2026-05-14T12:25:00Z
+Delegation log outdated,Consultant role missing,Site-699,minor,open,2026-05-14T16:45:00Z
+IRB approval lapsed,Protocol deviation not reported,Site-700,major,resolved,2026-05-14T08:00:00Z
+Missing consent form,Consent form missing witness name,Site-701,major,open,2026-05-14T10:30:00Z
+Late visit,Week 18 visit delayed by 3 days,Site-702,minor,open,2026-05-14T13:55:00Z
+Drug temp excursion,IP exposed to humidity,Site-703,critical,open,2026-05-14T07:20:00Z
+Unblinded email,Treatment assignment in body,Site-704,major,resolved,2026-05-14T09:30:00Z
+Missing AE log,AE resolution missing,Site-705,minor,in_progress,2026-05-14T14:40:00Z
+Lab sample delayed,Sample mislabeled,Site-706,major,open,2026-05-14T11:05:00Z
+Protocol deviation,Required concomitant med not logged,Site-707,critical,open,2026-05-14T16:10:00Z
+Informed consent error,Consent not updated,Site-708,critical,open,2026-05-14T08:45:00Z
+IP accountability gap,IP storage access missing,Site-709,major,open,2026-05-14T10:15:00Z
+Visit window missed,Week 20 visit outside range,Site-710,minor,resolved,2026-05-14T13:40:00Z
+Data query unresolved,Alcohol query pending,Site-711,minor,open,2026-05-14T09:25:00Z
+SAE reporting delay,Cardiac arrest SAE reported late,Site-712,critical,open,2026-05-14T12:50:00Z
+Medication error,Infusion pump wrong,Site-713,critical,open,2026-05-14T15:15:00Z
+Signature missing,CRC signature missing on page,Site-714,minor,in_progress,2026-05-14T08:05:00Z
+Eligibility criteria not met,Active infection,Site-715,major,open,2026-05-14T11:30:00Z
+Randomization error,IRT system error,Site-716,critical,in_progress,2026-05-14T14:45:00Z
+Source doc mismatch,Lab value transposed,Site-717,minor,open,2026-05-14T09:10:00Z
+Training certificate expired,Study nurse training expired,Site-718,major,open,2026-05-14T12:55:00Z
+Delegation log outdated,PI vacation not logged,Site-719,minor,open,2026-05-14T16:20:00Z
+IRB approval lapsed,Annual review overdue,Site-720,major,resolved,2026-05-14T08:35:00Z
+Missing consent form,Consent form missing subject email,Site-721,major,open,2026-05-14T10:00:00Z
+Late visit,Week 22 visit delayed by 4 days,Site-722,minor,open,2026-05-14T13:25:00Z
+Drug temp excursion,IP stored above max,Site-723,critical,open,2026-05-14T07:50:00Z
+Unblinded email,Treatment code visible in CC,Site-724,major,resolved,2026-05-14T09:15:00Z
+Missing AE log,AE action taken missing,Site-725,minor,open,2026-05-14T14:30:00Z
+Lab sample delayed,Sample shipped without ice,Site-726,major,open,2026-05-14T11:55:00Z
+Protocol deviation,Required fasting missed,Site-727,critical,open,2026-05-14T16:00:00Z
+Informed consent error,Consent signed by untrained,Site-728,critical,open,2026-05-14T08:10:00Z
+IP accountability gap,IP count discrepancy,Site-729,major,in_progress,2026-05-14T10:45:00Z
+Visit window missed,Week 24 visit missed,Site-730,minor,resolved,2026-05-14T13:10:00Z
+Data query unresolved,Subject age query open,Site-731,minor,open,2026-05-14T09:35:00Z
+SAE reporting delay,Seizure SAE reported late,Site-732,critical,open,2026-05-14T12:00:00Z
+Medication error,Wrong patient chart,Site-733,critical,open,2026-05-14T15:40:00Z
+Signature missing,Pharmacy signature missing on log,Site-734,minor,in_progress,2026-05-14T08:25:00Z
+Eligibility criteria not met,Recent transfusion,Site-735,major,open,2026-05-14T11:45:00Z
+Randomization error,Subject randomized wrong arm,Site-736,critical,open,2026-05-14T14:20:00Z
+Source doc mismatch,AE outcome recorded wrong,Site-737,minor,open,2026-05-14T09:50:00Z
+Training certificate expired,Medical monitor GCP lapsed,Site-738,major,open,2026-05-14T12:10:00Z
+Delegation log outdated,Temporary staff role missing,Site-739,minor,open,2026-05-14T16:35:00Z
+IRB approval lapsed,Safety report delayed,Site-740,major,resolved,2026-05-14T08:45:00Z
+Missing consent form,Consent form missing site protocol,Site-741,major,open,2026-05-14T10:15:00Z
+Late visit,Week 26 visit delayed by 2 days,Site-742,minor,open,2026-05-14T13:40:00Z
+Drug temp excursion,IP exposed to temp swing,Site-743,critical,in_progress,2026-05-14T07:05:00Z
+Unblinded email,Treatment assignment noted,Site-744,major,resolved,2026-05-14T09:40:00Z
+Missing AE log,AE severity missing,Site-745,minor,open,2026-05-14T14:55:00Z
+Lab sample delayed,Sample label unreadable,Site-746,major,open,2026-05-14T11:20:00Z
+Protocol deviation,Required ECG missed,Site-747,critical,open,2026-05-14T16:30:00Z
+Informed consent error,Consent process rushed,Site-748,critical,open,2026-05-14T08:20:00Z
+IP accountability gap,IP storage monitor overdue,Site-749,major,open,2026-05-14T10:50:00Z
+Visit window missed,Week 28 visit outside,Site-750,minor,resolved,2026-05-14T13:15:00Z
+Data query unresolved,Medical history query pending,Site-751,minor,open,2026-05-14T09:05:00Z
+SAE reporting delay,GI bleed SAE reported late,Site-752,critical,open,2026-05-14T12:35:00Z
+Medication error,IV bag connected wrong,Site-753,critical,open,2026-05-14T15:00:00Z
+Signature missing,PI signature missing on form,Site-754,minor,in_progress,2026-05-14T08:30:00Z
+Eligibility criteria not met,Uncontrolled diabetes,Site-755,major,open,2026-05-14T11:10:00Z
+Randomization error,IRT timeout during update,Site-756,critical,open,2026-05-14T14:55:00Z
+Source doc mismatch,Medication route mismatched,Site-757,minor,open,2026-05-14T09:20:00Z
+Training certificate expired,CRC training lapsed,Site-758,major,open,2026-05-14T12:45:00Z
+Delegation log outdated,Consultant transition missing,Site-759,minor,open,2026-05-14T16:15:00Z
+IRB approval lapsed,Protocol amendment delayed,Site-760,major,resolved,2026-05-14T08:50:00Z
+Missing consent form,Consent form missing subject DOB,Site-761,major,open,2026-05-14T10:25:00Z
+Late visit,Week 4 visit delayed by 3 days,Site-762,minor,open,2026-05-14T13:50:00Z
+Drug temp excursion,IP stored near heater,Site-763,critical,open,2026-05-14T07:35:00Z
+Unblinded email,Treatment code visible in subject,Site-764,major,resolved,2026-05-14T09:05:00Z
+Missing AE log,AE onset date missing,Site-765,minor,in_progress,2026-05-14T14:15:00Z
+Lab sample delayed,Sample mislabeled with wrong ID,Site-766,major,open,2026-05-14T11:40:00Z
+Protocol deviation,Required concomitant med not logged,Site-767,critical,open,2026-05-14T16:05:00Z
+Informed consent error,Consent not updated,Site-768,critical,open,2026-05-14T08:00:00Z
+IP accountability gap,IP count mismatch noted,Site-769,major,open,2026-05-14T10:35:00Z
+Visit window missed,Week 6 visit missed,Site-770,minor,resolved,2026-05-14T13:00:00Z
+Data query unresolved,Height unit query pending,Site-771,minor,open,2026-05-14T09:30:00Z
+SAE reporting delay,Respiratory SAE reported late,Site-772,critical,open,2026-05-14T12:20:00Z
+Medication error,Wrong dose given,Site-773,critical,open,2026-05-14T15:50:00Z
+Signature missing,CRC signature missing on log,Site-774,minor,in_progress,2026-05-14T08:15:00Z
+Eligibility criteria not met,Active liver disease,Site-775,major,open,2026-05-14T11:35:00Z
+Randomization error,Subject randomized to inactive,Site-776,critical,open,2026-05-14T14:00:00Z
+Source doc mismatch,Lab normal range error,Site-777,minor,open,2026-05-14T09:45:00Z
+Training certificate expired,Site coordinator training expired,Site-778,major,open,2026-05-14T12:25:00Z
+Delegation log outdated,PI delegation missing,Site-779,minor,open,2026-05-14T16:50:00Z
+IRB approval lapsed,Annual review delayed,Site-780,major,resolved,2026-05-14T08:05:00Z
+Missing consent form,Consent form missing site address,Site-781,major,open,2026-05-14T10:40:00Z
+Late visit,Week 8 visit delayed by 4 days,Site-782,minor,open,2026-05-14T13:05:00Z
+Drug temp excursion,IP exposed to light,Site-783,critical,in_progress,2026-05-14T07:15:00Z
+Unblinded email,Treatment assignment noted,Site-784,major,resolved,2026-05-14T09:50:00Z
+Missing AE log,AE severity missing,Site-785,minor,open,2026-05-14T14:05:00Z
+Lab sample delayed,Sample shipped incorrectly,Site-786,major,open,2026-05-14T11:30:00Z
+Protocol deviation,Required fasting not met,Site-787,critical,open,2026-05-14T16:40:00Z
+Informed consent error,Consent signed by wrong person,Site-788,critical,open,2026-05-14T08:35:00Z
+IP accountability gap,IP storage temp missing,Site-789,major,open,2026-05-14T10:05:00Z
+Visit window missed,Week 10 visit outside range,Site-790,minor,resolved,2026-05-14T13:30:00Z
+Data query unresolved,Smoking query open,Site-791,minor,open,2026-05-14T09:10:00Z
+SAE reporting delay,Fracture SAE reported late,Site-792,critical,open,2026-05-14T12:45:00Z
+Medication error,IV bag wrong,Site-793,critical,open,2026-05-14T15:10:00Z
+Signature missing,Pharmacy signature missing,Site-794,minor,in_progress,2026-05-14T08:40:00Z
+Eligibility criteria not met,Active autoimmune disease,Site-795,major,open,2026-05-14T11:55:00Z
+Randomization error,IRT timeout weekend,Site-796,critical,open,2026-05-14T14:30:00Z
+Source doc mismatch,AE outcome mismatched,Site-797,minor,open,2026-05-14T09:55:00Z
+Training certificate expired,Medical monitor training lapsed,Site-798,major,open,2026-05-14T12:00:00Z
+Delegation log outdated,Temporary staff missing,Site-799,minor,open,2026-05-14T16:25:00Z
+IRB approval lapsed,Safety report overdue,Site-800,major,resolved,2026-05-14T08:20:00Z
+Missing consent form,Consent form missing subject phone,Site-801,major,open,2026-05-14T10:50:00Z
+Late visit,Week 12 visit delayed by 2 days,Site-802,minor,open,2026-05-14T13:15:00Z
+Drug temp excursion,IP stored near vent,Site-803,critical,open,2026-05-14T07:45:00Z
+Unblinded email,Treatment code in attachment,Site-804,major,resolved,2026-05-14T09:20:00Z
+Missing AE log,AE causality missing,Site-805,minor,in_progress,2026-05-14T14:35:00Z
+Lab sample delayed,Sample arrived broken,Site-806,major,open,2026-05-14T11:05:00Z
+Protocol deviation,Required physical exam missed,Site-807,critical,open,2026-05-14T16:55:00Z
+Informed consent error,Consent process rushed,Site-808,critical,open,2026-05-14T08:50:00Z
+IP accountability gap,IP return shipment missing,Site-809,major,open,2026-05-14T10:25:00Z
+Visit window missed,Week 14 visit missed,Site-810,minor,resolved,2026-05-14T13:45:00Z
+Data query unresolved,Medical history query open,Site-811,minor,open,2026-05-14T09:35:00Z
+SAE reporting delay,Pneumonia SAE reported late,Site-812,critical,open,2026-05-14T12:10:00Z
+Medication error,Diluent wrong,Site-813,critical,open,2026-05-14T15:25:00Z
+Signature missing,PI signature missing on CRF,Site-814,minor,in_progress,2026-05-14T08:05:00Z
+Eligibility criteria not met,Uncontrolled hypertension,Site-815,major,open,2026-05-14T11:20:00Z
+Randomization error,Subject randomized before go live,Site-816,critical,open,2026-05-14T14:45:00Z
+Source doc mismatch,Visit time mismatched,Site-817,minor,open,2026-05-14T09:00:00Z
+Training certificate expired,Pharmacy staff GCP expired,Site-818,major,open,2026-05-14T12:35:00Z
+Delegation log outdated,Consultant role missing,Site-819,minor,open,2026-05-14T16:00:00Z
+IRB approval lapsed,Protocol deviation not reported,Site-820,major,resolved,2026-05-14T08:45:00Z
+Missing consent form,Consent form missing witness name,Site-821,major,open,2026-05-14T10:10:00Z
+Late visit,Week 16 visit delayed by 3 days,Site-822,minor,open,2026-05-14T13:35:00Z
+Drug temp excursion,IP exposed to humidity,Site-823,critical,in_progress,2026-05-14T07:00:00Z
+Unblinded email,Treatment assignment in body,Site-824,major,resolved,2026-05-14T09:30:00Z
+Missing AE log,AE resolution missing,Site-825,minor,open,2026-05-14T14:50:00Z
+Lab sample delayed,Sample mislabeled,Site-826,major,open,2026-05-14T11:25:00Z
+Protocol deviation,Required concomitant med not logged,Site-827,critical,open,2026-05-14T16:10:00Z
+Informed consent error,Consent not updated,Site-828,critical,open,2026-05-14T08:25:00Z
+IP accountability gap,IP storage access missing,Site-829,major,open,2026-05-14T10:55:00Z
+Visit window missed,Week 18 visit outside range,Site-830,minor,resolved,2026-05-14T13:20:00Z
+Data query unresolved,Alcohol query pending,Site-831,minor,open,2026-05-14T09:45:00Z
+SAE reporting delay,Cardiac arrest SAE reported late,Site-832,critical,open,2026-05-14T12:50:00Z
+Medication error,Infusion pump wrong,Site-833,critical,open,2026-05-14T15:30:00Z
+Signature missing,CRC signature missing on page,Site-834,minor,in_progress,2026-05-14T08:10:00Z
+Eligibility criteria not met,Active infection,Site-835,major,open,2026-05-14T11:45:00Z
+Randomization error,IRT system error,Site-836,critical,open,2026-05-14T14:05:00Z
+Source doc mismatch,Lab value transposed,Site-837,minor,open,2026-05-14T09:30:00Z
+Training certificate expired,Study nurse training expired,Site-838,major,open,2026-05-14T12:00:00Z
+Delegation log outdated,PI vacation not logged,Site-839,minor,open,2026-05-14T16:40:00Z
+IRB approval lapsed,Annual review overdue,Site-840,major,resolved,2026-05-14T08:30:00Z
+Missing consent form,Consent form missing subject email,Site-841,major,open,2026-05-14T10:00:00Z
+Late visit,Week 20 visit delayed by 4 days,Site-842,minor,open,2026-05-14T13:25:00Z
+Drug temp excursion,IP stored above max,Site-843,critical,open,2026-05-14T07:50:00Z
+Unblinded email,Treatment code visible in CC,Site-844,major,resolved,2026-05-14T09:10:00Z
+Missing AE log,AE action taken missing,Site-845,minor,in_progress,2026-05-14T14:15:00Z
+Lab sample delayed,Sample shipped without ice,Site-846,major,open,2026-05-14T11:50:00Z
+Protocol deviation,Required fasting missed,Site-847,critical,open,2026-05-14T16:30:00Z
+Informed consent error,Consent signed by untrained,Site-848,critical,open,2026-05-14T08:40:00Z
+IP accountability gap,IP count discrepancy,Site-849,major,open,2026-05-14T10:20:00Z
+Visit window missed,Week 22 visit missed,Site-850,minor,resolved,2026-05-14T13:40:00Z
+Data query unresolved,Subject age query open,Site-851,minor,open,2026-05-14T09:05:00Z
+SAE reporting delay,Seizure SAE reported late,Site-852,critical,open,2026-05-14T12:25:00Z
+Medication error,Wrong patient chart,Site-853,critical,open,2026-05-14T15:05:00Z
+Signature missing,Pharmacy signature missing on log,Site-854,minor,in_progress,2026-05-14T08:55:00Z
+Eligibility criteria not met,Recent transfusion,Site-855,major,open,2026-05-14T11:15:00Z
+Randomization error,Subject randomized wrong arm,Site-856,critical,open,2026-05-14T14:35:00Z
+Source doc mismatch,AE outcome recorded wrong,Site-857,minor,open,2026-05-14T09:50:00Z
+Training certificate expired,Medical monitor GCP lapsed,Site-858,major,open,2026-05-14T12:40:00Z
+Delegation log outdated,Temporary staff role missing,Site-859,minor,open,2026-05-14T16:15:00Z
+IRB approval lapsed,Safety report delayed,Site-860,major,resolved,2026-05-14T08:00:00Z
+Missing consent form,Consent form missing site protocol,Site-861,major,open,2026-05-14T10:35:00Z
+Late visit,Week 24 visit delayed by 2 days,Site-862,minor,open,2026-05-14T13:55:00Z
+Drug temp excursion,IP exposed to temp swing,Site-863,critical,in_progress,2026-05-14T07:25:00Z
+Unblinded email,Treatment assignment noted,Site-864,major,resolved,2026-05-14T09:45:00Z
+Missing AE log,AE severity missing,Site-865,minor,open,2026-05-14T14:00:00Z
+Lab sample delayed,Sample label unreadable,Site-866,major,open,2026-05-14T11:30:00Z
+Protocol deviation,Required ECG missed,Site-867,critical,open,2026-05-14T16:50:00Z
+Informed consent error,Consent process rushed,Site-868,critical,open,2026-05-14T08:15:00Z
+IP accountability gap,IP storage monitor overdue,Site-869,major,open,2026-05-14T10:45:00Z
+Visit window missed,Week 26 visit outside,Site-870,minor,resolved,2026-05-14T13:10:00Z
+Data query unresolved,Medical history query pending,Site-871,minor,open,2026-05-14T09:25:00Z
+SAE reporting delay,GI bleed SAE reported late,Site-872,critical,open,2026-05-14T12:50:00Z
+Medication error,IV bag connected wrong,Site-873,critical,open,2026-05-14T15:40:00Z
+Signature missing,PI signature missing on form,Site-874,minor,in_progress,2026-05-14T08:30:00Z
+Eligibility criteria not met,Uncontrolled diabetes,Site-875,major,open,2026-05-14T11:00:00Z
+Randomization error,IRT timeout during update,Site-876,critical,open,2026-05-14T14:15:00Z
+Source doc mismatch,Medication route mismatched,Site-877,minor,open,2026-05-14T09:40:00Z
+Training certificate expired,CRC training lapsed,Site-878,major,open,2026-05-14T12:20:00Z
+Delegation log outdated,Consultant transition missing,Site-879,minor,open,2026-05-14T16:35:00Z
+IRB approval lapsed,Protocol amendment delayed,Site-880,major,resolved,2026-05-14T08:55:00Z
+Missing consent form,Consent form missing subject DOB,Site-881,major,open,2026-05-14T10:10:00Z
+Late visit,Week 28 visit delayed by 3 days,Site-882,minor,open,2026-05-14T13:30:00Z
+Drug temp excursion,IP stored near heater,Site-883,critical,open,2026-05-14T07:40:00Z
+Unblinded email,Treatment code visible in subject,Site-884,major,resolved,2026-05-14T09:15:00Z
+Missing AE log,AE onset date missing,Site-885,minor,in_progress,2026-05-14T14:30:00Z
+Lab sample delayed,Sample mislabeled with wrong ID,Site-886,major,open,2026-05-14T11:55:00Z
+Protocol deviation,Required concomitant med not logged,Site-887,critical,open,2026-05-14T16:05:00Z
+Informed consent error,Consent not updated,Site-888,critical,open,2026-05-14T08:05:00Z
+IP accountability gap,IP count mismatch noted,Site-889,major,open,2026-05-14T10:35:00Z
+Visit window missed,Week 30 visit missed,Site-890,minor,resolved,2026-05-14T13:05:00Z
+Data query unresolved,Height unit query pending,Site-891,minor,open,2026-05-14T09:50:00Z
+SAE reporting delay,Respiratory SAE reported late,Site-892,critical,open,2026-05-14T12:15:00Z
+Medication error,Wrong dose given,Site-893,critical,open,2026-05-14T15:25:00Z
+Signature missing,CRC signature missing on log,Site-894,minor,in_progress,2026-05-14T08:45:00Z
+Eligibility criteria not met,Active liver disease,Site-895,major,open,2026-05-14T11:40:00Z
+Randomization error,Subject randomized to inactive,Site-896,critical,open,2026-05-14T14:50:00Z
+Source doc mismatch,Lab normal range error,Site-897,minor,open,2026-05-14T09:15:00Z
+Training certificate expired,Site coordinator training expired,Site-898,major,open,2026-05-14T12:30:00Z
+Delegation log outdated,PI delegation missing,Site-899,minor,open,2026-05-14T16:00:00Z
+IRB approval lapsed,Annual review delayed,Site-900,major,resolved,2026-05-14T08:20:00Z
+Missing consent form,Consent form missing site address,Site-901,major,open,2026-05-14T10:50:00Z
+Late visit,Week 2 visit delayed by 4 days,Site-902,minor,open,2026-05-14T13:15:00Z
+Drug temp excursion,IP exposed to light,Site-903,critical,in_progress,2026-05-14T07:30:00Z
+Unblinded email,Treatment assignment noted,Site-904,major,resolved,2026-05-14T09:40:00Z
+Missing AE log,AE severity missing,Site-905,minor,open,2026-05-14T14:05:00Z
+Lab sample delayed,Sample shipped incorrectly,Site-906,major,open,2026-05-14T11:25:00Z
+Protocol deviation,Required fasting not met,Site-907,critical,open,2026-05-14T16:45:00Z
+Informed consent error,Consent signed by wrong person,Site-908,critical,open,2026-05-14T08:50:00Z
+IP accountability gap,IP storage temp missing,Site-909,major,open,2026-05-14T10:15:00Z
+Visit window missed,Week 4 visit outside range,Site-910,minor,resolved,2026-05-14T13:40:00Z
+Data query unresolved,Smoking query open,Site-911,minor,open,2026-05-14T09:05:00Z
+SAE reporting delay,Fracture SAE reported late,Site-912,critical,open,2026-05-14T12:40:00Z
+Medication error,IV bag wrong,Site-913,critical,open,2026-05-14T15:00:00Z
+Signature missing,Pharmacy signature missing,Site-914,minor,in_progress,2026-05-14T08:10:00Z
+Eligibility criteria not met,Active autoimmune disease,Site-915,major,open,2026-05-14T11:50:00Z
+Randomization error,IRT timeout weekend,Site-916,critical,open,2026-05-14T14:25:00Z
+Source doc mismatch,AE outcome mismatched,Site-917,minor,open,2026-05-14T09:35:00Z
+Training certificate expired,Medical monitor training lapsed,Site-918,major,open,2026-05-14T12:05:00Z
+Delegation log outdated,Temporary staff missing,Site-919,minor,open,2026-05-14T16:20:00Z
+IRB approval lapsed,Safety report overdue,Site-920,major,resolved,2026-05-14T08:35:00Z
+Missing consent form,Consent form missing subject phone,Site-921,major,open,2026-05-14T10:05:00Z
+Late visit,Week 6 visit delayed by 2 days,Site-922,minor,open,2026-05-14T13:30:00Z
+Drug temp excursion,IP stored near vent,Site-923,critical,open,2026-05-14T07:15:00Z
+Unblinded email,Treatment code in attachment,Site-924,major,resolved,2026-05-14T09:25:00Z
+Missing AE log,AE causality missing,Site-925,minor,in_progress,2026-05-14T14:45:00Z
+Lab sample delayed,Sample arrived broken,Site-926,major,open,2026-05-14T11:10:00Z
+Protocol deviation,Required physical exam missed,Site-927,critical,open,2026-05-14T16:35:00Z
+Informed consent error,Consent process rushed,Site-928,critical,open,2026-05-14T08:00:00Z
+IP accountability gap,IP return shipment missing,Site-929,major,open,2026-05-14T10:30:00Z
+Visit window missed,Week 8 visit missed,Site-930,minor,resolved,2026-05-14T13:55:00Z
+Data query unresolved,Medical history query open,Site-931,minor,open,2026-05-14T09:20:00Z
+SAE reporting delay,Pneumonia SAE reported late,Site-932,critical,open,2026-05-14T12:55:00Z
+Medication error,Diluent wrong,Site-933,critical,open,2026-05-14T15:35:00Z
+Signature missing,PI signature missing on CRF,Site-934,minor,in_progress,2026-05-14T08:25:00Z
+Eligibility criteria not met,Uncontrolled hypertension,Site-935,major,open,2026-05-14T11:15:00Z
+Randomization error,Subject randomized before go live,Site-936,critical,open,2026-05-14T14:40:00Z
+Source doc mismatch,Visit time mismatched,Site-937,minor,open,2026-05-14T09:00:00Z
+Training certificate expired,Pharmacy staff GCP expired,Site-938,major,open,2026-05-14T12:45:00Z
+Delegation log outdated,Consultant role missing,Site-939,minor,open,2026-05-14T16:10:00Z
+IRB approval lapsed,Protocol deviation not reported,Site-940,major,resolved,2026-05-14T08:50:00Z
+Missing consent form,Consent form missing witness name,Site-941,major,open,2026-05-14T10:20:00Z
+Late visit,Week 10 visit delayed by 3 days,Site-942,minor,open,2026-05-14T13:45:00Z
+Drug temp excursion,IP exposed to humidity,Site-943,critical,in_progress,2026-05-14T07:05:00Z
+Unblinded email,Treatment assignment in body,Site-944,major,resolved,2026-05-14T09:50:00Z
+Missing AE log,AE resolution missing,Site-945,minor,open,2026-05-14T14:25:00Z
+Lab sample delayed,Sample mislabeled,Site-946,major,open,2026-05-14T11:40:00Z
+Protocol deviation,Required concomitant med not logged,Site-947,critical,open,2026-05-14T16:55:00Z
+Informed consent error,Consent not updated,Site-948,critical,open,2026-05-14T08:15:00Z
+IP accountability gap,IP storage access missing,Site-949,major,open,2026-05-14T10:45:00Z
+Visit window missed,Week 12 visit outside range,Site-950,minor,resolved,2026-05-14T13:05:00Z
+Data query unresolved,Alcohol query pending,Site-951,minor,open,2026-05-14T09:30:00Z
+SAE reporting delay,Cardiac arrest SAE reported late,Site-952,critical,open,2026-05-14T12:20:00Z
+Medication error,Infusion pump wrong,Site-953,critical,open,2026-05-14T15:45:00Z
+Signature missing,CRC signature missing on page,Site-954,minor,in_progress,2026-05-14T08:50:00Z
+Eligibility criteria not met,Active infection,Site-955,major,open,2026-05-14T11:30:00Z
+Randomization error,IRT system error,Site-956,critical,open,2026-05-14T14:05:00Z
+Source doc mismatch,Lab value transposed,Site-957,minor,open,2026-05-14T09:15:00Z
+Training certificate expired,Study nurse training expired,Site-958,major,open,2026-05-14T12:35:00Z
+Delegation log outdated,PI vacation not logged,Site-959,minor,open,2026-05-14T16:00:00Z
+IRB approval lapsed,Annual review overdue,Site-960,major,resolved,2026-05-14T08:05:00Z
+Missing consent form,Consent form missing subject email,Site-961,major,open,2026-05-14T10:35:00Z
+Late visit,Week 14 visit delayed by 4 days,Site-962,minor,open,2026-05-14T13:55:00Z
+Drug temp excursion,IP stored above max,Site-963,critical,open,2026-05-14T07:45:00Z
+Unblinded email,Treatment code visible in CC,Site-964,major,resolved,2026-05-14T09:10:00Z
+Missing AE log,AE action taken missing,Site-965,minor,in_progress,2026-05-14T14:00:00Z
+Lab sample delayed,Sample shipped without ice,Site-966,major,open,2026-05-14T11:20:00Z
+Protocol deviation,Required fasting missed,Site-967,critical,open,2026-05-14T16:20:00Z
+Informed consent error,Consent signed by untrained,Site-968,critical,open,2026-05-14T08:40:00Z
+IP accountability gap,IP count discrepancy,Site-969,major,open,2026-05-14T10:10:00Z
+Visit window missed,Week 16 visit missed,Site-970,minor,resolved,2026-05-14T13:35:00Z
+Data query unresolved,Subject age query open,Site-971,minor,open,2026-05-14T09:45:00Z
+SAE reporting delay,Seizure SAE reported late,Site-972,critical,open,2026-05-14T12:10:00Z
+Medication error,Wrong patient chart,Site-973,critical,open,2026-05-14T15:50:00Z
+Signature missing,Pharmacy signature missing on log,Site-974,minor,in_progress,2026-05-14T08:20:00Z
+Eligibility criteria not met,Recent transfusion,Site-975,major,open,2026-05-14T11:05:00Z
+Randomization error,Subject randomized wrong arm,Site-976,critical,open,2026-05-14T14:30:00Z
+Source doc mismatch,AE outcome recorded wrong,Site-977,minor,open,2026-05-14T09:05:00Z
+Training certificate expired,Medical monitor GCP lapsed,Site-978,major,open,2026-05-14T12:50:00Z
+Delegation log outdated,Temporary staff role missing,Site-979,minor,open,2026-05-14T16:15:00Z
+IRB approval lapsed,Safety report delayed,Site-980,major,resolved,2026-05-14T08:30:00Z
+Missing consent form,Consent form missing site protocol,Site-981,major,open,2026-05-14T10:00:00Z
+Late visit,Week 18 visit delayed by 2 days,Site-982,minor,open,2026-05-14T13:20:00Z
+Drug temp excursion,IP exposed to temp swing,Site-983,critical,in_progress,2026-05-14T07:55:00Z
+Unblinded email,Treatment assignment noted,Site-984,major,resolved,2026-05-14T09:35:00Z
+Missing AE log,AE severity missing,Site-985,minor,open,2026-05-14T14:40:00Z
+Lab sample delayed,Sample label unreadable,Site-986,major,open,2026-05-14T11:55:00Z
+Protocol deviation,Required ECG missed,Site-987,critical,open,2026-05-14T16:05:00Z
+Informed consent error,Consent process rushed,Site-988,critical,open,2026-05-14T08:10:00Z
+IP accountability gap,IP storage monitor overdue,Site-989,major,open,2026-05-14T10:25:00Z
+Visit window missed,Week 20 visit outside,Site-990,minor,resolved,2026-05-14T13:50:00Z
+Data query unresolved,Medical history query pending,Site-991,minor,open,2026-05-14T09:20:00Z
+SAE reporting delay,GI bleed SAE reported late,Site-992,critical,open,2026-05-14T12:45:00Z
+Medication error,IV bag connected wrong,Site-993,critical,open,2026-05-14T15:15:00Z
+Signature missing,PI signature missing on form,Site-994,minor,in_progress,2026-05-14T08:00:00Z
+Eligibility criteria not met,Uncontrolled diabetes,Site-995,major,open,2026-05-14T11:35:00Z
+Randomization error,IRT timeout during update,Site-996,critical,open,2026-05-14T14:55:00Z
+Source doc mismatch,Medication route mismatched,Site-997,minor,open,2026-05-14T09:40:00Z
+Training certificate expired,CRC training lapsed,Site-998,major,open,2026-05-14T12:15:00Z
+Delegation log outdated,Consultant transition missing,Site-999,minor,open,2026-05-14T16:45:00Z
+IRB approval lapsed,Protocol amendment delayed,Site-101,major,resolved,2026-05-14T08:25:00Z

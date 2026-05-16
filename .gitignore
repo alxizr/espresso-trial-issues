@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+**/dist/
+**/build/
+.turbo/
+
+# TypeScript/JavaScript
+*.js.map
+*.tsbuildinfo
+.next/
+.nuxt/
+public/dist/
+
+# Python (if present)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment specific
+.env
+.env.local
+.env.*
+!.env.example
+
+# SSH keys (never commit)
+*.pem
+
+# Coverage
+coverage/
+.nyc_output/
+.htmlcov/
+
+# Temporary files
+*.tmp
+*.temp
